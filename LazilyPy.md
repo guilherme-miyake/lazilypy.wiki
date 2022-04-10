@@ -53,7 +53,7 @@ with LazyContext(open, new_file, "w") as lazy:
     logger.info(f"File exists? {os.path.exists(new_file)}")
     logger.info(f"My object is: {lazy}")
 ```
-If a given context is not used, it is not started, and it will not exit as well.
+If a given context is not used in any way (method, attributes or even operators), it will not start, and it will not exit as well.
 
 ### @make_lazy decorator example:
 
