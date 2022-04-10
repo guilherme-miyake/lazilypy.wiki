@@ -1,6 +1,3 @@
-# Generic Lazy Evaluation
-## Solving multiple clients, credentials and contexts on large script sets
-
 ## Problem definition
 
 Whenever there are many third-party clients/objects on a set of scripts, I usually face one or more of the following problems
@@ -73,7 +70,7 @@ client_c.do_something()  # initializes ClientC, call do_something method and ret
 print(client_c)  # should call and print ClientC object __repr__
 ```
 
-## Why do I want it?
+## How I would use this lazy evaluation to solve some of my issues:
 
 I believe that a generic lazy evaluation would enable me to write a solution with the best of both common solutions I provided above.
 
