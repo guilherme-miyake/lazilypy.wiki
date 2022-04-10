@@ -1,6 +1,3 @@
-# LazilyPy
-#### Generic lazy evaluation with proper type hints
-
 ## How to Install
 Install from Python Packages directory with
 ```bash
